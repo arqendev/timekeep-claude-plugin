@@ -1,0 +1,15 @@
+{
+    "name": "timekeep",
+    "description": "The Timekeep plugin for Claude: Philippine attendance, rosters, leave, labor costs and draft payroll.",
+    "owner": {
+        "name": "Timekeep",
+        "url": "https://timekeep.ph"
+    },
+    "plugins": [
+        {
+            "name": "timekeep",
+            "source": "./",
+            "description": "Manage Philippine attendance, optimize shift rosters, check leave and labor costs, and prepare draft payroll runs in Timekeep."
+        }
+    ]
+}

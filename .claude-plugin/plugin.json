@@ -1,0 +1,24 @@
+{
+    "name": "timekeep",
+    "displayName": "Timekeep",
+    "version": "1.0.0",
+    "description": "Manage Philippine attendance, optimize shift rosters, check leave and labor costs, and prepare draft payroll runs in Timekeep.",
+    "author": {
+        "name": "Timekeep",
+        "url": "https://timekeep.ph"
+    },
+    "homepage": "https://timekeep.ph",
+    "privacyPolicyUrl": "https://v2.timekeep.ph/legal/privacy",
+    "license": "MIT",
+    "icon": "./.claude-plugin/icon.png",
+    "keywords": [
+        "philippines",
+        "attendance",
+        "payroll",
+        "hr",
+        "timekeeping",
+        "schedules",
+        "roster",
+        "leave"
+    ]
+}

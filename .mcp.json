@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "timekeep": {
+            "type": "http",
+            "url": "https://app.timekeep.ph/mcp"
+        }
+    }
+}

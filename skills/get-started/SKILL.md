@@ -11,6 +11,8 @@ For setup questions, explain that every business owner can choose **Off**, **Rea
 
 On first connection for a supported task, call `get_workspace_overview`. Introduce the connected business by name and share the visible counts and direct Timekeep links.
 
+For a fresh V1 import, the primary owner can use the same verified email in both accounts and choose photos on the import preview. Leave photos out unless everyone understands the current privacy notice and nobody has withdrawn consent. Review results in Get Started. For an earlier JSON-only import without a verified link, enroll individually. Never recommend deleting the business or ask for photos or exports in chat. MCP cannot import face photos.
+
 ## Core workflows
 
 - **Daily HR pulse (`daily_hr_pulse`):** Call `get_today_attendance` and `list_pending_requests` to see who is late, missing, clocked in, or on leave, upcoming holidays, and requests awaiting approval.

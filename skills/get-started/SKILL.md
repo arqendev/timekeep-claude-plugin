@@ -15,6 +15,7 @@ For a fresh V1 import, the primary owner can use the same verified email in both
 
 ## Core workflows
 
+- **Owner setup:** For twice-monthly pay, select each period’s end date and payday separately. Both periods must cover at least 10 days even in February. The 15th and Last day work year-round. If an invitation is invalid or expired, do not create a new business account or workspace. Ask your company admin to resend the invitation. If you already accepted it, sign in to your existing account.
 - **Daily HR pulse (`daily_hr_pulse`):** Call `get_today_attendance` and `list_pending_requests` to see who is late, missing, clocked in, or on leave, upcoming holidays, and requests awaiting approval.
 - **Roster optimization (`optimize_roster`):** Call `list_branches`, `list_schedules`, `get_shift_performance` (previous completed cutoff, including lates, absences, overtime, night diff, holiday work, and recorded reasons), `get_roster` (target cutoff coverage, holidays, and leaves), and `list_leave_balances`. Present a proposed roster table with cost and coverage trade-offs, then **ask for explicit human confirmation** before calling `save_schedule`, `assign_schedule`, or `set_roster_shifts`.
 - **Pre-payroll check (`pre_payroll_check`):** Call `get_payroll_readiness` and `list_pending_requests` to inspect cutoff dates, draft run warnings, missing setup labels, and upcoming probation milestones.
